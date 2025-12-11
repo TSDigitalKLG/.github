@@ -12,32 +12,94 @@
 
 ---
 
-## 👋 Welcome to TS Digital KLG
+## 👋 Hey There!
 
-We're a passionate team of creators dedicated to building meaningful digital experiences that make a difference. Our mission is simple: transform great ideas into reality through thoughtful design and innovation.
+We're a small team from Switzerland building web platforms. Currently focused on SnipMatch, our marketplace for hair salons and models.
 
 ## 🚀 What We Do
 
-We believe technology should serve people, not the other way around. That's why we focus on creating solutions that are:
+We build web apps with modern tech. Nothing fancy, just solid solutions that work.
 
-- **User-Centered** – Every project starts with understanding real needs
-- **Beautifully Crafted** – Design and functionality go hand in hand
-- **Impact-Driven** – We build things that matter
+### 💻 Web Development
+We build web apps with modern tech. Nothing fancy, just solid solutions that work.
 
-## 💡 Our Projects
+### 📚 Learning & Growing
+We love trying new tech and learning as we go. Every project makes us better.
 
-### Snipmatch
-A marketplace connecting hair salons with people who want free haircuts
+### 🇨🇭 From Switzerland
+Based in Switzerland, we care about quality and getting things right.
 
-We're the team behind innovative platforms that bring people together and solve real-world challenges. Each project reflects our commitment to creating value for everyone involved.
+## 💇 SnipMatch
 
-## 🌍 Our Values
+### A <span style="color: #6950ff;">marketplace</span> connecting salons with hair models
 
-**Innovation First** – We're always exploring new ways to solve problems and push boundaries.
+Get free haircuts while helping hairdressers practice and show their skills.
 
-**Quality Matters** – From concept to launch, we never compromise on excellence.
+#### What's SnipMatch?
 
-**Community Driven** – We build for people, with people at the center of everything we do.
+A platform where salons and academies can find people who want free haircuts. Simple idea: they get practice and portfolio material, you get styled for free.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**For Salons & Schools**
+- 📝 Post events in minutes
+- 📸 Add photos to attract models
+- 📊 Manage bookings easily
+
+</td>
+<td width="50%" valign="top">
+
+**For Models**
+- ✨ Sign up in seconds
+- 💯 It's **100% free** - seriously
+- 👨‍🎨 Get styled by real professionals
+
+</td>
+</tr>
+</table>
+
+#### Win-Win for Everyone
+
+SnipMatch brings together salons looking for models and people who want free haircuts. It's still early days, but we're excited to see where it goes.
+
+## 👥 The Team
+
+**Just two developers from Switzerland trying to build cool stuff**
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <a href="https://github.com/joetuescher">
+          <img src="https://github.com/joetuescher.png" width="120px;" alt="Joe Tüscher" style="border-radius: 50%;"/><br/>
+          <sub><b>Joe Tüscher</b></sub>
+        </a>
+        <br/>
+        <a href="https://github.com/joetuescher">@joetuescher</a>
+        <br/>
+        <sub>Co-Founder & Developer</sub>
+        <br/>
+        <sub><i>Loves building stuff and figuring out how to make ideas actually work.</i></sub>
+      </td>
+      <td align="center" width="50%">
+        <a href="https://github.com/DominicSaladin">
+          <img src="https://github.com/DominicSaladin.png" width="120px;" alt="Dominic Saladin" style="border-radius: 50%;"/><br/>
+          <sub><b>Dominic Saladin</b></sub>
+        </a>
+        <br/>
+        <a href="https://github.com/DominicSaladin">@DominicSaladin</a>
+        <br/>
+        <sub>Co-Founder & Developer</sub>
+        <br/>
+        <sub><i>Enjoys coding and making things look good while they work.</i></sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
+We started TS-Digital to work on projects we care about. SnipMatch is our first big one, and we're learning a ton as we build it.
 
 ## 📫 Let's Connect
 
