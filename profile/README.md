@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="res/banner.svg" alt="TS Digital KLG Banner" width="100%">
+  <img src="../res/banner.svg" alt="TS Digital KLG Banner" width="100%">
   
   <br/>
   <br/>
